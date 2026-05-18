@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>发药管理</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="header">
+        <div class="header-left">
+            <span class="hospital-name">聚医单体医院</span>
+            <svg class="dropdown-icon" width="12" height="12" viewBox="0 0 12 12"><path d="M3 5l3 3 3-3" stroke="#fff" fill="none" stroke-width="1.5"/></svg>
+        </div>
+        <div class="header-tabs">
+            <div class="header-tab active">
+                <span>发药管理</span>
+                <svg class="tab-close" width="12" height="12" viewBox="0 0 12 12"><path d="M3 3l6 6M9 3l-6 6" stroke="#fff" fill="none" stroke-width="1.5"/></svg>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="header-search">
+                <svg width="16" height="16" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5" stroke="#fff" fill="none" stroke-width="1.5"/><path d="M11 11l3 3" stroke="#fff" stroke-width="1.5"/></svg>
+            </div>
+            <div class="header-notification">
+                <svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1.5a4.5 4.5 0 014.5 4.5v3l1 2H2.5l1-2V6A4.5 4.5 0 018 1.5z" stroke="#fff" fill="none" stroke-width="1.2"/><path d="M6.5 13a1.5 1.5 0 003 0" stroke="#fff" fill="none" stroke-width="1.2"/></svg>
+            </div>
+            <div class="header-avatar">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23ddd'/%3E%3Ccircle cx='16' cy='12' r='5' fill='%23999'/%3E%3Cpath d='M6 28c0-5.5 4.5-10 10-10s10 4.5 10 10' fill='%23999'/%3E%3C/svg%3E" alt="avatar">
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- 左侧导航栏 -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <div class="nav-item">
+                    <div class="nav-item-header">
+                        <svg class="nav-icon" width="16" height="16" viewBox="0 0 16 16"><rect x="2" y="2" width="12" height="12" rx="2" stroke="#666" fill="none" stroke-width="1.2"/></svg>
+                        <span>工作台</span>
+                        <svg class="nav-arrow" width="12" height="12" viewBox="0 0 12 12"><path d="M4 3l3 3-3 3" stroke="#999" fill="none" stroke-width="1.5"/></svg>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <div class="nav-item-header">
+                        <svg class="nav-icon" width="16" height="16" viewBox="0 0 16 16"><path d="M2 4h12M2 8h12M2 12h12" stroke="#666" fill="none" stroke-width="1.2"/></svg>
+                        <span>挂号管理</span>
+                        <svg class="nav-arrow" width="12" height="12" viewBox="0 0 12 12"><path d="M4 3l3 3-3 3" stroke="#999" fill="none" stroke-width="1.5"/></svg>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <div class="nav-item-header">
+                        <svg class="nav-icon" width="16" height="16" viewBox="0 0 16 16"><path d="M8 2v12M2 8h12" stroke="#666" fill="none" stroke-width="1.5"/></svg>
+                        <span>问诊管理</span>
+                        <svg class="nav-arrow" width="12" height="12" viewBox="0 0 12 12"><path d="M4 3l3 3-3 3" stroke="#999" fill="none" stroke-width="1.5"/></svg>
+                    </div>
+                </div>
+                <div class="nav-item expanded">
+                    <div class="nav-item-header">
+                        <svg class="nav-icon" width="16" height="16" viewBox="0 0 16 16"><rect x="3" y="2" width="10" height="12" rx="1" stroke="#666" fill="none" stroke-width="1.2"/><path d="M5 5h6M5 8h6M5 11h4" stroke="#666" fill="none" stroke-width="1"/></svg>
+                        <span>处方管理</span>
+                        <svg class="nav-arrow down" width="12" height="12" viewBox="0 0 12 12"><path d="M4 3l3 3-3 3" stroke="#999" fill="none" stroke-width="1.5"/></svg>
+                    </div>
+                    <div class="nav-submenu">
+                        <a href="#" class="nav-subitem">处方列表</a>
+                        <a href="#" class="nav-subitem active">发药管理</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <div class="nav-item-header">
+                        <svg class="nav-icon" width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" stroke="#666" fill="none" stroke-width="1.2"/><path d="M8 4v4l3 2" stroke="#666" fill="none" stroke-width="1.2"/></svg>
+                        <span>排班管理</span>
+                        <svg class="nav-arrow" width="12" height="12" viewBox="0 0 12 12"><path d="M4 3l3 3-3 3" stroke="#999" fill="none" stroke-width="1.5"/></svg>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <div class="nav-item-header">
+                        <svg class="nav-icon" width="16" height="16" viewBox="0 0 16 16"><path d="M2 13V3h12v10H2z" stroke="#666" fill="none" stroke-width="1.2"/><path d="M5 1v4M11 1v4" stroke="#666" fill="none" stroke-width="1.2"/></svg>
+                        <span>财务管理</span>
+                        <svg class="nav-arrow" width="12" height="12" viewBox="0 0 12 12"><path d="M4 3l3 3-3 3" stroke="#999" fill="none" stroke-width="1.5"/></svg>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <div class="nav-item-header">
+                        <svg class="nav-icon" width="16" height="16" viewBox="0 0 16 16"><path d="M8 2l6 4v6l-6 4-6-4V6z" stroke="#666" fill="none" stroke-width="1.2"/></svg>
+                        <span>药品管理</span>
+                        <svg class="nav-arrow" width="12" height="12" viewBox="0 0 12 12"><path d="M4 3l3 3-3 3" stroke="#999" fill="none" stroke-width="1.5"/></svg>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <div class="nav-item-header">
+                        <svg class="nav-icon" width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="5" r="3" stroke="#666" fill="none" stroke-width="1.2"/><path d="M3 14c0-3 2.5-5 5-5s5 2 5 5" stroke="#666" fill="none" stroke-width="1.2"/></svg>
+                        <span>患者管理</span>
+                        <svg class="nav-arrow" width="12" height="12" viewBox="0 0 12 12"><path d="M4 3l3 3-3 3" stroke="#999" fill="none" stroke-width="1.5"/></svg>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <div class="nav-item-header">
+                        <svg class="nav-icon" width="16" height="16" viewBox="0 0 16 16"><rect x="2" y="3" width="12" height="10" rx="1" stroke="#666" fill="none" stroke-width="1.2"/><path d="M2 6h12" stroke="#666" fill="none" stroke-width="1.2"/></svg>
+                        <span>系统设置</span>
+                        <svg class="nav-arrow" width="12" height="12" viewBox="0 0 12 12"><path d="M4 3l3 3-3 3" stroke="#999" fill="none" stroke-width="1.5"/></svg>
+                    </div>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- 主内容区 -->
+        <main class="content">
+            <!-- 搜索筛选区 -->
+            <div class="filter-bar">
+                <div class="filter-item">
+                    <input type="text" placeholder="搜索医生" class="filter-input">
+                </div>
+                <div class="filter-item">
+                    <input type="text" placeholder="搜索患者" class="filter-input">
+                </div>
+                <div class="filter-item">
+                    <input type="text" placeholder="科室名称" class="filter-input">
+                </div>
+                <div class="filter-item date-range">
+                    <input type="text" placeholder="开始日期" class="filter-input date-input">
+                    <span class="date-separator">~</span>
+                    <input type="text" placeholder="结束日期" class="filter-input date-input">
+                    <svg class="calendar-icon" width="14" height="14" viewBox="0 0 14 14"><rect x="1" y="2" width="12" height="10" rx="1" stroke="#999" fill="none" stroke-width="1"/><path d="M1 5h12M4 0.5v3M10 0.5v3" stroke="#999" fill="none" stroke-width="1"/></svg>
+                </div>
+                <button class="btn btn-primary btn-search">查询</button>
+                <button class="btn btn-default btn-reset">重置</button>
+            </div>
+
+            <!-- Tab 切换 -->
+            <div class="tabs">
+                <div class="tab active" data-tab="all">全部处方</div>
+                <div class="tab" data-tab="pending">待发货</div>
+                <div class="tab" data-tab="refund">申请退费</div>
+            </div>
+
+            <!-- 数据表格 -->
+            <div class="table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>处方编号</th>
+                            <th>患者姓名</th>
+                            <th>医生</th>
+                            <th>科室</th>
+                            <th>处方金额</th>
+                            <th>发货状态</th>
+                            <th>审方状态</th>
+                            <th>操作时间</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- 分页 -->
+            <div class="pagination">
+                <span class="pagination-total">共 <span id="totalCount">8</span> 条</span>
+                <div class="pagination-controls">
+                    <button class="page-btn prev" disabled>&lt;</button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn next">&gt;</button>
+                </div>
+                <div class="pagination-size">
+                    <select class="page-size-select">
+                        <option>20条/页</option>
+                        <option>50条/页</option>
+                        <option>100条/页</option>
+                    </select>
+                </div>
+                <div class="pagination-jump">
+                    前往 <input type="text" class="jump-input"> 页
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- 详情抽屉 -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <div class="drawer" id="detailDrawer">
+        <div class="drawer-header">
+            <span class="drawer-title">详情</span>
+            <svg class="drawer-close" id="drawerClose" width="16" height="16" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8" stroke="#666" fill="none" stroke-width="1.5"/></svg>
+        </div>
+        <div class="drawer-body">
+            <!-- 患者信息 -->
+            <div class="patient-info">
+                <div class="patient-avatar">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Ccircle cx='24' cy='24' r='24' fill='%23e8e8e8'/%3E%3Ccircle cx='24' cy='18' r='7' fill='%23bbb'/%3E%3Cpath d='M10 44c0-8 6-14 14-14s14 6 14 14' fill='%23bbb'/%3E%3C/svg%3E" alt="patient">
+                </div>
+                <div class="patient-detail">
+                    <div class="patient-name-row">
+                        <span class="patient-name" id="drawerPatientName">张三</span>
+                        <span class="patient-tag" id="drawerPayStatus">待付款</span>
+                    </div>
+                    <div class="patient-meta">
+                        <span id="drawerPatientGender">男</span>
+                        <span class="meta-divider">|</span>
+                        <span id="drawerPatientAge">35岁</span>
+                        <span class="meta-divider">|</span>
+                        <span id="drawerPatientPhone">138****1234</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 处方信息 -->
+            <div class="prescription-section">
+                <div class="section-title">处方信息</div>
+                <div class="info-grid">
+                    <div class="info-row">
+                        <span class="info-label">处方编号</span>
+                        <span class="info-value" id="drawerPrescNo">CF20240101001</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">开方医生</span>
+                        <span class="info-value" id="drawerDoctor">李医生</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">开方科室</span>
+                        <span class="info-value" id="drawerDept">内科</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">处方金额</span>
+                        <span class="info-value" id="drawerAmount">¥128.00</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">开方时间</span>
+                        <span class="info-value" id="drawerTime">2024-01-01 10:30:00</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">诊断</span>
+                        <span class="info-value" id="drawerDiagnosis">上呼吸道感染</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 审核记录 -->
+            <div class="prescription-section" id="reviewSection">
+                <div class="section-title">审核记录</div>
+                <ul class="review-timeline" id="reviewTimeline"></ul>
+            </div>
+
+            <!-- 药品信息 -->
+            <div class="prescription-section">
+                <div class="section-title">药品信息</div>
+                <div class="drug-list" id="drawerDrugList">
+                    <div class="drug-item">
+                        <div class="drug-name">阿莫西林胶囊</div>
+                        <div class="drug-spec">0.5g*24粒/盒 × 2盒</div>
+                        <div class="drug-usage">用法：口服，一次1粒，一日3次</div>
+                    </div>
+                    <div class="drug-item">
+                        <div class="drug-name">布洛芬缓释胶囊</div>
+                        <div class="drug-spec">0.3g*20粒/盒 × 1盒</div>
+                        <div class="drug-usage">用法：口服，一次1粒，一日2次</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 底部按钮 -->
+        <div class="drawer-footer" id="drawerFooter">
+            <button class="btn btn-default btn-close-drawer" id="btnCloseDrawer">关闭</button>
+            <button class="btn btn-primary btn-approve hidden" id="btnApprove">初审通过</button>
+            <button class="btn btn-danger btn-reject hidden" id="btnReject">初审拒绝</button>
+            <button class="btn btn-final-approve hidden" id="btnFinalApprove">终审通过</button>
+            <button class="btn btn-final-reject hidden" id="btnFinalReject">终审拒绝</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
